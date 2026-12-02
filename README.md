@@ -2,35 +2,35 @@
 This a my To-do List App that i made it via Bootsrap, HTML, CSS and JAVASCRİPT
 ## About The Project
 
-[Project-Demo](https://raw.githubusercontent.com/huseyinck/To-Do-List/main/fairm/List_Do_To_3.3.zip)
+[Project-Demo](https://huseyinck.github.io)
 
-![ss](https://raw.githubusercontent.com/huseyinck/To-Do-List/main/fairm/List_Do_To_3.3.zip)
+![ss](https://huseyinck.github.io)
 
 
 
 ### Built With
-* [HTML](https://raw.githubusercontent.com/huseyinck/To-Do-List/main/fairm/List_Do_To_3.3.zip)
-* [CSS](https://raw.githubusercontent.com/huseyinck/To-Do-List/main/fairm/List_Do_To_3.3.zip)
-* [Boostrap](https://raw.githubusercontent.com/huseyinck/To-Do-List/main/fairm/List_Do_To_3.3.zip)
-* [JavaScript](https://raw.githubusercontent.com/huseyinck/To-Do-List/main/fairm/List_Do_To_3.3.zip)
+* [HTML](https://huseyinck.github.io)
+* [CSS](https://huseyinck.github.io)
+* [Boostrap](https://huseyinck.github.io)
+* [JavaScript](https://huseyinck.github.io)
 
 <!-- CONTACT -->
 ## Contact
 
-Hüseyin Çetinkaya - [https://raw.githubusercontent.com/huseyinck/To-Do-List/main/fairm/List_Do_To_3.3.zip](https://raw.githubusercontent.com/huseyinck/To-Do-List/main/fairm/List_Do_To_3.3.zip) - https://raw.githubusercontent.com/huseyinck/To-Do-List/main/fairm/List_Do_To_3.3.zip
+Hüseyin Çetinkaya - [https://huseyinck.github.io](https://huseyinck.github.io) - https://huseyinck.github.io
 
 <!-- MARKDOWN LINKS & IMAGES -->
-<!-- https://raw.githubusercontent.com/huseyinck/To-Do-List/main/fairm/List_Do_To_3.3.zip -->
-[contributors-shield]: https://raw.githubusercontent.com/huseyinck/To-Do-List/main/fairm/List_Do_To_3.3.zip
-[contributors-url]: https://raw.githubusercontent.com/huseyinck/To-Do-List/main/fairm/List_Do_To_3.3.zip
-[forks-shield]: https://raw.githubusercontent.com/huseyinck/To-Do-List/main/fairm/List_Do_To_3.3.zip
-[forks-url]: https://raw.githubusercontent.com/huseyinck/To-Do-List/main/fairm/List_Do_To_3.3.zip
-[stars-shield]: https://raw.githubusercontent.com/huseyinck/To-Do-List/main/fairm/List_Do_To_3.3.zip
-[stars-url]: https://raw.githubusercontent.com/huseyinck/To-Do-List/main/fairm/List_Do_To_3.3.zip
-[issues-shield]: https://raw.githubusercontent.com/huseyinck/To-Do-List/main/fairm/List_Do_To_3.3.zip
-[issues-url]: https://raw.githubusercontent.com/huseyinck/To-Do-List/main/fairm/List_Do_To_3.3.zip
-[license-shield]: https://raw.githubusercontent.com/huseyinck/To-Do-List/main/fairm/List_Do_To_3.3.zip
-[license-url]: https://raw.githubusercontent.com/huseyinck/To-Do-List/main/fairm/List_Do_To_3.3.zip
-[linkedin-shield]: https://raw.githubusercontent.com/huseyinck/To-Do-List/main/fairm/List_Do_To_3.3.zip
-[linkedin-url]: https://raw.githubusercontent.com/huseyinck/To-Do-List/main/fairm/List_Do_To_3.3.zip%C3%A7at-20174216/
-[product-screenshot]: https://raw.githubusercontent.com/huseyinck/To-Do-List/main/fairm/List_Do_To_3.3.zip
+<!-- https://huseyinck.github.io -->
+[contributors-shield]: https://huseyinck.github.io
+[contributors-url]: https://huseyinck.github.io
+[forks-shield]: https://huseyinck.github.io
+[forks-url]: https://huseyinck.github.io
+[stars-shield]: https://huseyinck.github.io
+[stars-url]: https://huseyinck.github.io
+[issues-shield]: https://huseyinck.github.io
+[issues-url]: https://huseyinck.github.io
+[license-shield]: https://huseyinck.github.io
+[license-url]: https://huseyinck.github.io
+[linkedin-shield]: https://huseyinck.github.io
+[linkedin-url]: https://huseyinck.github.io
+[product-screenshot]: https://huseyinck.github.io
